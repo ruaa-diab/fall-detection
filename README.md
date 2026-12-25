@@ -78,4 +78,4 @@ It's a PlatformIO project for an ESP32 with an MPU6500, an INMP441 microphone an
 
 ## Who made it
 
-I made this with my two partners, [Raghad](https://github.com/raghadjam) and [Yasmin](https://github.com/YasminAlShawawrh). I took care of the software, especially the AI: collecting the data, choosing the model, training it and testing it. I also did a big part of the backend and co-wrote the ESP32 firmware.
+I made this with my two partners, [Raghad](https://github.com/raghadjam) and [Yasmin](https://github.com/YasminAlShawawrh). I took care of the AI, and I worked on the backend and the ESP32 code too.

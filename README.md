@@ -35,6 +35,8 @@ The voice question is there because a false alarm costs something too. If a care
 
 SisFall was recorded with two accelerometers. We only kept the channels our sensor really has, so the model never learned from data the device can't give it. We also recorded our own falls and daily movements with the device, and those files are in `ESP32/datasetCSV`.
 
+`sentinel_6ch.py` is the training on SisFall. The model in `backend/model` was fine-tuned after that, with extra running and daily movement data.
+
 ## Results
 
 Tested on people the model never saw during training, one young adult and one elderly person from SisFall:
@@ -76,4 +78,4 @@ It's a PlatformIO project for an ESP32 with an MPU6500, an INMP441 microphone an
 
 ## Who made it
 
-I made this with my two partners, [Raghad](https://github.com/raghadjam) and [Yasmin](https://github.com/YasminAlShawawrh). I took care of the software, especially the AI: collecting the data, choosing the model, training it and testing it.
+I made this with my two partners, [Raghad](https://github.com/raghadjam) and [Yasmin](https://github.com/YasminAlShawawrh). I took care of the software, especially the AI: collecting the data, choosing the model, training it and testing it. I also did a big part of the backend and co-wrote the ESP32 firmware.

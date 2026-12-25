@@ -1,0 +1,6 @@
+.env
+venv/
+__pycache__/
+*.db
+.pio/
+ESP32/include/config.h

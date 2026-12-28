@@ -39,15 +39,22 @@ SisFall was recorded with two accelerometers. We only kept the channels our sens
 
 ## Results
 
-Tested on people the model never saw during training, one young adult and one elderly person from SisFall:
+First on SisFall, with two people the model never saw during training, one young adult and one elderly person:
 
 | Accuracy | Sensitivity | Specificity |
 |---|---|---|
-| 97.21% | 98.78% | 97.12% |
+| 97.58% | 95.72% | 97.68% |
 
 Sensitivity is the share of real falls it catches, and it's the number we cared about most.
 
-Two people is a small test group. The next step would be testing with more people wearing the real device, especially elderly people.
+Then on our own device, which is a different sensor. That's where it got hard: the same model missed almost half of the falls. We recorded our own data, made more training examples from it, and fine-tuned the model. These are the results on 130 recorded windows that were kept out of the training:
+
+| | Accuracy | Sensitivity |
+|---|---|---|
+| Trained on SisFall only | 71.5% | 52.1% |
+| After fine-tuning | 91.5% | 87.5% |
+
+Both test groups are small. The next step would be testing with more people wearing the real device, especially elderly people.
 
 ## What's in here
 
